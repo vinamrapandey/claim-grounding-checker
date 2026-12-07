@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Check which claims in an answer are supported by a reference document.">
+  <title>Grounded or not</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="demo.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Grounded or not</h1>
+      <p>Check an answer against a reference. Try the example below or paste your own text.</p>
+    </header>
+
+    <form id="checker">
+      <div class="inputs">
+        <label for="reference">Reference<textarea id="reference" rows="8" required>Contact support within 7 days of delivery if your order arrives damaged.
+Include your order number and a photo of the damage.
+We will email you a prepaid return label if the item needs to be sent back.
+
+Unopened items can be returned within 30 days of delivery.
+Refunds go to the original payment method.</textarea></label>
+        <label for="answer">Answer<textarea id="answer" rows="8" required>- Contact support within 14 days of delivery if your order arrives damaged.
+- Include your order number and a photo of the damage.</textarea></label>
+      </div>
+      <button type="submit">Check answer</button>
+    </form>
+
+    <section aria-labelledby="results-heading">
+      <h2 id="results-heading">Results</h2>
+      <div id="results" aria-live="polite"></div>
+      <noscript>Enable JavaScript to run the checker in your browser.</noscript>
+    </section>
+    <footer>
+      <p>Text stays in your browser. The checker compares wording, so paraphrases and changed details can be unclear.</p>
+      <a href="https://github.com/vinamrapandey/claim-grounding-checker">View source on GitHub</a>
+    </footer>
+  </main>
+</body>
+</html>
